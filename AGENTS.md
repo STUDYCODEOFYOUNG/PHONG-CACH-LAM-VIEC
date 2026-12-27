@@ -2,6 +2,8 @@
 
 > **Dành cho AI Agent:** Đọc hết file này trước khi làm việc. Mục "Quan sát" là nhận xét ban đầu từ một cuộc trò chuyện, chưa được tôi xác nhận. Mục "Đề xuất" là quy tắc mặc định. Chỗ ghi `___` là chưa có dữ liệu: không tự đoán, hãy hỏi khi cần.
 
+> **Quy trình bổ sung:** Đọc [AI_WORKFLOW.md](AI_WORKFLOW.md) để áp dụng các quy tắc điều phối, xác nhận, kiểm chứng và bàn giao. Giữ nguyên hồ sơ cá nhân và quy ước lệnh đã có.
+
 ## 1. Phong cách làm việc
 **Quan sát**
 - Giao việc ngắn gọn, đi thẳng vào kết quả cần có.
